@@ -1,0 +1,48 @@
+2026-02-20 20:55:49,769 - INFO - Generated credential_harvest phishing email for alice
+2026-02-20 20:55:49,772 - INFO - Saved phishing email to generated_emails/phishing_alice_20260220_205549.txt
+2026-02-20 20:55:49,773 - INFO - Generated credential_harvest phishing email for bob
+2026-02-20 20:55:49,775 - INFO - Saved phishing email to generated_emails/phishing_bob_20260220_205549.txt
+2026-02-20 20:55:49,776 - INFO - Generated credential_harvest phishing email for charlie
+2026-02-20 20:55:49,780 - INFO - Saved phishing email to generated_emails/phishing_charlie_20260220_205549.txt
+2026-02-20 20:55:49,782 - INFO - Generated credential_harvest phishing email for david
+2026-02-20 20:55:49,785 - INFO - Saved phishing email to generated_emails/phishing_david_20260220_205549.txt
+2026-02-20 20:56:56,829 - INFO - Generated credential_harvest phishing email for alice
+2026-02-20 20:56:56,831 - INFO - Saved phishing email to generated_emails/phishing_alice_20260220_205656.txt
+2026-02-20 20:56:56,831 - INFO - Generated credential_harvest phishing email for bob
+2026-02-20 20:56:56,833 - INFO - Saved phishing email to generated_emails/phishing_bob_20260220_205656.txt
+2026-02-20 20:56:56,834 - INFO - Generated credential_harvest phishing email for charlie
+2026-02-20 20:56:56,835 - INFO - Saved phishing email to generated_emails/phishing_charlie_20260220_205656.txt
+2026-02-20 20:56:56,836 - INFO - Generated credential_harvest phishing email for david
+2026-02-20 20:56:56,837 - INFO - Saved phishing email to generated_emails/phishing_david_20260220_205656.txt
+2026-02-20 20:56:59,763 - INFO - Generated credential_harvest phishing email for alice
+2026-02-20 20:56:59,766 - INFO - Saved phishing email to generated_emails/phishing_alice_20260220_205659.txt
+2026-02-20 20:56:59,767 - INFO - Generated credential_harvest phishing email for bob
+2026-02-20 20:56:59,770 - INFO - Saved phishing email to generated_emails/phishing_bob_20260220_205659.txt
+2026-02-20 20:56:59,771 - INFO - Generated credential_harvest phishing email for charlie
+2026-02-20 20:56:59,774 - INFO - Saved phishing email to generated_emails/phishing_charlie_20260220_205659.txt
+2026-02-20 20:56:59,775 - INFO - Generated credential_harvest phishing email for david
+2026-02-20 20:56:59,778 - INFO - Saved phishing email to generated_emails/phishing_david_20260220_205659.txt
+2026-03-03 19:29:22,146 - INFO - Generated credential_harvest phishing email for alice
+2026-03-03 19:29:22,148 - INFO - Saved phishing email to generated_emails/phishing_alice_20260303_192922.txt
+2026-03-03 19:29:22,149 - INFO - Generated credential_harvest phishing email for bob
+2026-03-03 19:29:22,151 - INFO - Saved phishing email to generated_emails/phishing_bob_20260303_192922.txt
+2026-03-03 19:29:22,152 - INFO - Generated credential_harvest phishing email for charlie
+2026-03-03 19:29:22,154 - INFO - Saved phishing email to generated_emails/phishing_charlie_20260303_192922.txt
+2026-03-03 19:29:22,154 - INFO - Generated credential_harvest phishing email for david
+2026-03-03 19:29:22,157 - INFO - Saved phishing email to generated_emails/phishing_david_20260303_192922.txt
+2026-03-03 19:29:26,804 - INFO - Generated credential_harvest phishing email for alice
+2026-03-03 19:29:26,805 - INFO - Saved phishing email to generated_emails/phishing_alice_20260303_192926.txt
+2026-03-03 19:29:26,805 - INFO - Generated credential_harvest phishing email for bob
+2026-03-03 19:29:26,805 - INFO - Saved phishing email to generated_emails/phishing_bob_20260303_192926.txt
+2026-03-03 19:29:26,806 - INFO - Generated credential_harvest phishing email for charlie
+2026-03-03 19:29:26,807 - INFO - Saved phishing email to generated_emails/phishing_charlie_20260303_192926.txt
+2026-03-03 19:29:26,807 - INFO - Generated credential_harvest phishing email for david
+2026-03-03 19:29:26,809 - INFO - Saved phishing email to generated_emails/phishing_david_20260303_192926.txt
+2026-03-03 19:29:35,881 - INFO - Generated credential_harvest phishing email for alice
+2026-03-03 19:29:35,882 - INFO - Saved phishing email to generated_emails/phishing_alice_20260303_192935.txt
+2026-03-03 19:29:35,882 - INFO - Generated credential_harvest phishing email for bob
+2026-03-03 19:29:35,883 - INFO - Saved phishing email to generated_emails/phishing_bob_20260303_192935.txt
+2026-03-03 19:29:35,884 - INFO - Generated credential_harvest phishing email for charlie
+2026-03-03 19:29:35,885 - INFO - Saved phishing email to generated_emails/phishing_charlie_20260303_192935.txt
+2026-03-03 19:29:35,885 - INFO - Generated credential_harvest phishing email for david
+2026-03-03 19:29:35,886 - INFO - Saved phishing email to generated_emails/phishing_david_20260303_192935.txt
